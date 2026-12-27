@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="x-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Carrito</title>
+    <link rel="stylesheet" href="css/Normalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <h1 class="nombre-sitio">Tech<span>Store</span></h1>
+            <button id="dark-mode-toggle" class="dark-mode-toggle" aria-label="Alternar modo oscuro">
+                <span id="dark-mode-icon">☀︎</span>
+            </button>
+        </div>
+    </header>
+    <div class="contenedor-navegacion">
+        <nav class="nav-principal contenedor">
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="blog.html">Blog</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="carrito.html" class="carrito-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+            </a>
+        </nav>
+    </div>
+    <div class="hero"></div>
+
+    <main class="contenido-principal contenedor">
+        <h2 class="text-center">Carrito de Compras</h2>
+        <div id="lista-carrito" class="listado-productos">
+            <!-- Los productos del carrito se cargarán aquí con JavaScript -->
+        </div>
+        <div id="total-carrito" class="text-center">
+            <h3>Total: $<span id="total">0.00</span></h3>
+            <button id="proceder-compra" class="btn">Proceder a compra</button>
+        </div>
+
+        <div id="formulario-compra" class="formulario" style="display: none;">
+            <h2 class="text-center">Finalizar Compra</h2>
+            <form id="form-datos-envio">
+                <fieldset>
+                    <legend>Datos de Envío</legend>
+                    <div class="campo">
+                        <label for="nombre-completo">Nombre y Apellido:</label>
+                        <input class="input" id="nombre-completo" type="text" placeholder="Tu nombre completo" required>
+                    </div>
+                    <div class="campo">
+                        <label for="direccion">Dirección:</label>
+                        <input class="input" id="direccion" type="text" placeholder="Tu dirección completa" required>
+                    </div>
+                    <div class="campo">
+                        <label for="correo">Correo Electrónico:</label>
+                        <input class="input" id="correo" type="email" placeholder="Tu correo electrónico" required>
+                    </div>
+                    <div class="campo">
+                        <label for="telefono">Teléfono (opcional):</label>
+                        <input class="input" id="telefono" type="tel" placeholder="Tu teléfono">
+                    </div>
+                </fieldset>
+                <input type="submit" class="btn" value="Confirmar Compra">
+            </form>
+        </div>
+
+        <div id="confirmacion-compra" style="display: none; text-align: center;">
+            <h2>¡Compra realizada con éxito!</h2>
+            <p>Se ha enviado un correo electrónico con los detalles de tu pedido.</p>
+            <div id="detalles-compra">
+                <!-- Aquí se mostrarán los detalles de la compra -->
+            </div>
+            <a href="index.html" class="btn">Volver al inicio</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="grid-footer contenedor">
+            <div>
+                <h3>Categorías</h3>
+                <nav class="footer-menu">
+                    <a href="#">Laptops</a>
+                    <a href="#">Smartphones</a>
+                    <a href="#">Tablets</a>
+                    <a href="#">Accesorios</a>
+                    <a href="#">Audio</a>
+                </nav>
+            </div>
+            <div>
+                <h3>Sobre Nosotros</h3>
+                <nav class="footer-menu">
+                    <a href="#">Nuestra Historia</a>
+                    <a href="#">Misión y Visión</a>
+                    <a href="#">Equipo</a>
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Términos de Servicio</a>
+                </nav>
+            </div>
+            <div>
+                <h3>Soporte</h3>
+                <nav class="footer-menu">
+                    <a href="#">Preguntas Frecuentes</a>
+                    <a href="#">Atención al Cliente</a>
+                    <a href="#">Garantía y Devoluciones</a>
+                </nav>
+            </div>
+        </div>
+        <p class="copyright">© 2025 TechStore. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/modo_oscurito.js"></script>
+    <script src="js/carrito.js"></script>
+</body>
+
+</html>
